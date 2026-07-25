@@ -1,0 +1,40 @@
+sku,product_category,product_line,size_category,length_inch,width_inch,material_type,standard_cost,standard_price
+ES7230,Mattress,Ergo,Small,72,30,Base Foam,3900.00,9100.00
+ES7530,Mattress,Ergo,Small,75,30,Base Foam,4000.00,9400.00
+ES7830,Mattress,Ergo,Small,78,30,Base Foam,4200.00,9800.00
+ED7242,Mattress,Ergo,Double,72,42,Base Foam,5400.00,12700.00
+ED7542,Mattress,Ergo,Double,75,42,Base Foam,5700.00,13200.00
+ED7842,Mattress,Ergo,Double,78,42,Base Foam,5900.00,13800.00
+EQ7260,Mattress,Ergo,Queen,72,60,Base Foam,7800.00,18100.00
+EQ7560,Mattress,Ergo,Queen,75,60,Base Foam,8100.00,18900.00
+EQ7860,Mattress,Ergo,Queen,78,60,Base Foam,8400.00,19700.00
+EK7272,Mattress,Ergo,King,72,72,Base Foam,9300.00,21800.00
+EK7572,Mattress,Ergo,King,75,72,Base Foam,9700.00,22700.00
+EK7872,Mattress,Ergo,King,78,72,Base Foam,10100.00,23600.00
+OS7230,Mattress,Ortho,Small,72,30,Orthopedic Foam,5100.00,12200.00
+OS7530,Mattress,Ortho,Small,75,30,Orthopedic Foam,5300.00,12800.00
+OS7830,Mattress,Ortho,Small,78,30,Orthopedic Foam,5500.00,13300.00
+OD7242,Mattress,Ortho,Double,72,42,Orthopedic Foam,7100.00,17100.00
+OD7542,Mattress,Ortho,Double,75,42,Orthopedic Foam,7400.00,17900.00
+OD7842,Mattress,Ortho,Double,78,42,Orthopedic Foam,7700.00,18600.00
+OQ7260,Mattress,Ortho,Queen,72,60,Orthopedic Foam,10100.00,24500.00
+OQ7560,Mattress,Ortho,Queen,75,60,Orthopedic Foam,10500.00,25500.00
+OQ7860,Mattress,Ortho,Queen,78,60,Orthopedic Foam,11000.00,26500.00
+OK7272,Mattress,Ortho,King,72,72,Orthopedic Foam,12100.00,29400.00
+OK7572,Mattress,Ortho,King,75,72,Orthopedic Foam,12600.00,30600.00
+OK7872,Mattress,Ortho,King,78,72,Orthopedic Foam,13100.00,31800.00
+LS7230,Mattress,Latex,Small,72,30,Natural Latex,7000.00,16800.00
+LS7530,Mattress,Latex,Small,75,30,Natural Latex,7300.00,17500.00
+LS7830,Mattress,Latex,Small,78,30,Natural Latex,7600.00,18200.00
+LD7242,Mattress,Latex,Double,72,42,Natural Latex,9800.00,23500.00
+LD7542,Mattress,Latex,Double,75,42,Natural Latex,10200.00,24500.00
+LD7842,Mattress,Latex,Double,78,42,Natural Latex,10600.00,25500.00
+LQ7260,Mattress,Latex,Queen,72,60,Natural Latex,14000.00,33600.00
+LQ7560,Mattress,Latex,Queen,75,60,Natural Latex,14600.00,35000.00
+LQ7860,Mattress,Latex,Queen,78,60,Natural Latex,15200.00,36400.00
+LK7272,Mattress,Latex,King,72,72,Natural Latex,16800.00,40300.00
+LK7572,Mattress,Latex,King,75,72,Natural Latex,17500.00,42000.00
+LK7872,Mattress,Latex,King,78,72,Natural Latex,18200.00,43600.00
+P-XSOFT,Pillow,Sleep Acc.,Standard,,,Microfiber,300.00,1000.00
+P-XFIRM,Pillow,Sleep Acc.,Standard,,,Hard Foam,380.00,1200.00
+P-MEM,Pillow,Sleep Acc.,Standard,,,Memory Foam,450.00,1500.00

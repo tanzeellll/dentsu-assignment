@@ -1,0 +1,16 @@
+year_month,warehouse,sku,product_name,inventory_quantity,cost_per_unit
+2026-07,MUM,OQ7560,Ortho Queen Mattress (75x60),168,10500.0
+2026-07,MUM,OD7542,Ortho Double Mattress (75x42),0,7400.0
+2026-07,MUM,LQ7260,Latex Queen Mattress (72x60),638,14000.0
+2026-07,MUM,ED7242,Ergo Double Mattress (72x42),53,5400.0
+2026-07,MUM,EQ7860,Ergo Queen Mattress (78x60),131,8400.0
+2026-07,MUM,LS7230,Latex Small Mattress (72x30),58,7000.0
+2026-07,MUM,LK7872,Latex King Mattress (78x72),184,18200.0
+2026-07,MUM,LQ7860,Latex Queen Mattress (78x60),198,15200.0
+2026-07,MUM,LD7242,Latex Double Mattress (72x42),186,9800.0
+2026-07,MUM,EQ7260,Ergo Queen Mattress (72x60),177,7800.0
+2026-07,MUM,P-MEM,Memory Foam Pillow,79,450.0
+2026-07,MUM,ED7542,Ergo Double Mattress (75x42),125,5700.0
+2026-07,MUM,LQ7560,Latex Queen Mattress (75x60),128,14600.0
+2026-07,MUM,OK7572,Ortho King Mattress (75x72),143,12600.0
+2026-07,MUM,OQ7260,Ortho Queen Mattress (72x60),187,10100.0

@@ -1,0 +1,3 @@
+﻿order_year_month,total_revenue,total_orders,total_units_sold,average_order_value,unique_customers,orders_per_customer,MoM_revenue_growth_pct,YoY_revenue_growth_pct,pipeline_run_id,gold_processing_time
+2026-06,65931919,1443,3482,45690.87,54,26.72,-9.1,,fb570f3a-ecaa-4fdd-8e3b-080ddcf275e0,
+2026-05,72535199,1551,3781,46766.73,54,28.72,,,6af58bb4-4408-4d02-a424-4de163c2299a,2026-07-25T11:57:58.2165520

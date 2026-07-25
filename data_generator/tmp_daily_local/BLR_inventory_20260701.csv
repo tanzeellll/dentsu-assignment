@@ -1,0 +1,25 @@
+year_month,warehouse,sku,product_name,inventory_quantity,cost_per_unit
+2026-07,BLR,EK7872,Ergo King Mattress (78x72),61,10100.0
+2026-07,BLR,OQ7560,Ortho Queen Mattress (75x60),659,10500.0
+2026-07,BLR,ES7530,Ergo Small Mattress (75x30),708,4000.0
+2026-07,BLR,OD7542,Ortho Double Mattress (75x42),12,7400.0
+2026-07,BLR,P-XSOFT,Extra Soft Microfiber Pillow,110,300.0
+2026-07,BLR,OD7842,Ortho Double Mattress (78x42),0,7700.0
+2026-07,BLR,LD7242,Latex Double Mattress (72x42),40,9800.0
+2026-07,BLR,LQ7560,Latex Queen Mattress (75x60),178,14600.0
+2026-07,BLR,P-MEM,Memory Foam Pillow,127,450.0
+2026-07,BLR,OS7230,Ortho Small Mattress (72x30),34,5100.0
+2026-07,BLR,EQ7860,Ergo Queen Mattress (78x60),28,8400.0
+2026-07,BLR,LS7830,Latex Small Mattress (78x30),83,7600.0
+2026-07,BLR,ED7842,Ergo Double Mattress (78x42),167,5900.0
+2026-07,BLR,OK7872,Ortho King Mattress (78x72),124,13100.0
+2026-07,BLR,LD7842,Latex Double Mattress (78x42),815,10600.0
+2026-07,BLR,OS7830,Ortho Small Mattress (78x30),111,5500.0
+2026-07,BLR,OK7572,Ortho King Mattress (75x72),81,12600.0
+2026-07,BLR,EQ7260,Ergo Queen Mattress (72x60),38,7800.0
+2026-07,BLR,ES7830,Ergo Small Mattress (78x30),936,4200.0
+2026-07,BLR,ES7230,Ergo Small Mattress (72x30),643,3900.0
+2026-07,BLR,LS7230,Latex Small Mattress (72x30),500,7000.0
+2026-07,BLR,ED7542,Ergo Double Mattress (75x42),787,5700.0
+2026-07,BLR,OK7272,Ortho King Mattress (72x72),133,12100.0
+2026-07,BLR,EK7572,Ergo King Mattress (75x72),159,9700.0
