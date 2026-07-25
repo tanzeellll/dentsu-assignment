@@ -1,0 +1,52 @@
+order_id,order_item_id,order_year,order_month,order_day,customer_id,customer_name,shipping_address,shipping_pincode,channel,warehouse,sku,product_name,gross_sales,product_cost,discount_percentage,shipment_mode,shipment_year,shipment_month,shipment_day
+U-50349,1,2026,07,07,C-1044,Rajesh Bhasin,"553, Indiranagar",560038,Shopify,DEL,OD7242,Ortho Double Mattress (72x42),17100.0,7100.0,0.09,Express,2026,07,09
+U-50349,2,2026,07,07,C-1044,Rajesh Bhasin,"553, Indiranagar",560038,Shopify,DEL,EQ7860,Ergo Queen Mattress (78x60),19700.0,8400.0,0.16,Express,2026,07,08
+U-50349,3,2026,07,07,C-1044,Rajesh Bhasin,"553, Indiranagar",560038,Shopify,DEL,ES7830,Ergo Small Mattress (78x30),9800.0,4200.0,0.18,Express,2026,07,10
+U-50349,4,2026,07,07,C-1044,Rajesh Bhasin,"553, Indiranagar",560038,Shopify,DEL,OQ7260,Ortho Queen Mattress (72x60),24500.0,10100.0,0.14,Express,2026,07,10
+U-50350,1,2026,07,07,C-1016,Divya Bhasin,"399, Lajpat Nagar",110024,Shopify,DEL,OK7572,Ortho King Mattress (75x72),30600.0,12600.0,0.1,Express,2026,07,10
+U-50350,2,2026,07,07,C-1016,Divya Bhasin,"399, Lajpat Nagar",110024,Shopify,DEL,EK7872,Ergo King Mattress (78x72),23600.0,10100.0,0.16,Express,2026,07,08
+U-50350,3,2026,07,07,C-1016,Divya Bhasin,"399, Lajpat Nagar",110024,Shopify,DEL,EK7872,Ergo King Mattress (78x72),23600.0,10100.0,0.06,Express,2026,07,08
+U-50351,1,2026,07,07,C-1002,Ananya Kulkarni,"537, Indiranagar",560038,Flipkart,DEL,LK7572,Latex King Mattress (75x72),42000.0,17500.0,0.17,Express,2026,07,10
+U-50351,2,2026,07,07,C-1002,Ananya Kulkarni,"537, Indiranagar",560038,Flipkart,DEL,LD7542,Latex Double Mattress (75x42),24500.0,10200.0,0.1,Express,2026,07,10
+U-50351,2,2026,07,07,C-1002,Ananya Kulkarni,"537, Indiranagar",560038,Flipkart,DEL,LD7542,Latex Double Mattress (75x42),24500.0,10200.0,0.1,Express,2026,07,10
+U-50351,3,2026,07,07,C-1002,Ananya Kulkarni,"537, Indiranagar",560038,Flipkart,DEL,EK7272,Ergo King Mattress (72x72),21800.0,9300.0,0.05,Express,2026,07,10
+U-50351,4,2026,07,07,C-1002,Ananya Kulkarni,"537, Indiranagar",560038,Flipkart,DEL,ES7230,Ergo Small Mattress (72x30),9100.0,3900.0,,Express,2026,07,08
+U-50352,1,2026,07,07,C-1010,Rajesh Bhasin,"921, Koramangala",560095,Amazon,DEL,LS7230,Latex Small Mattress (72x30),16800.0,7000.0,0.1,Express,2026,07,08
+U-50352,2,2026,07,07,C-1010,Rajesh Bhasin,"921, Koramangala",560095,Amazon,DEL,ES7830,,9800.0,4200.0,0.12,Express,2026,07,10
+U-50352,3,2026,07,07,C-1010,Rajesh Bhasin,"921, Koramangala",560095,Amazon,DEL,ES7530,Ergo Small Mattress (75x30),9400.0,4000.0,0.09,Express,2026,07,09
+U-50352,3,2026,07,07,C-1010,Rajesh Bhasin,"921, Koramangala",560095,Amazon,DEL,ES7530,Ergo Small Mattress (75x30),9400.0,4000.0,0.09,Express,2026,07,09
+U-50352,4,2026,07,07,C-1010,Rajesh Bhasin,"921, Koramangala",560095,Amazon,DEL,ED7542,Ergo Double Mattress (75x42),13200.0,5700.0,0.19,Express,2026,07,08
+U-50353,1,2026,07,07,C-1001,Vikas Kulkarni,"234, Koramangala",560095,Flipkart,DEL,LK7272,Latex King Mattress (72x72),40300.0,16800.0,0.12,Express,2026,07,09
+U-50353,2,2026,07,07,C-1001,Vikas Kulkarni,"234, Koramangala",560095,Flipkart,DEL,EQ7560,Ergo Queen Mattress (75x60),18900.0,8100.0,0.17,Express,2026,07,09
+U-50354,1,2026,07,07,C-1050,Vikas Bhasin,"585, Lajpat Nagar",110024,Flipkart,DEL,LK7572,Latex King Mattress (75x72),42000.0,17500.0,0.14,Express,2026,07,10
+U-50355,1,2026,07,07,C-1036,Arjun Joshi,"318, Whitefield",560066,Shopify,DEL,P-XSOFT,Extra Soft Microfiber Pillow,1000.0,300.0,0.1,Express,2026,07,08
+U-50355,2,2026,07,07,C-1036,Arjun Joshi,"318, Whitefield",560066,Shopify,DEL,P-XSOFT,Extra Soft Microfiber Pillow,1000.0,300.0,0.1,Express,2026,07,08
+U-50355,3,2026,07,07,C-1036,Arjun Joshi,"318, Whitefield",560066,Shopify,DEL,OK7872,Ortho King Mattress (78x72),31800.0,13100.0,0.14,Express,2026,07,09
+U-50356,1,2026,07,07,C-1016,Divya Bhasin,"399, Lajpat Nagar",110024,Shopify,DEL,LS7530,Latex Small Mattress (75x30),17500.0,7300.0,0.14,Express,2026,07,09
+U-50356,2,2026,07,07,C-1016,Divya Bhasin,"399, Lajpat Nagar",110024,Shopify,DEL,EK7272,,21800.0,9300.0,0.1,Express,2026,07,09
+U-50357,1,2026,07,07,C-1018,Ritu Sharma,"722, Bandra West",400050,Flipkart,DEL,OQ7260,Ortho Queen Mattress (72x60),24500.0,10100.0,0.09,Express,2026,07,09
+U-50357,2,2026,07,07,C-1018,Ritu Sharma,"722, Bandra West",400050,Flipkart,DEL,OS7230,,12200.0,5100.0,0.08,Express,2026,07,10
+U-50357,3,2026,07,07,C-1018,Ritu Sharma,"722, Bandra West",400050,Flipkart,DEL,OD7542,Ortho Double Mattress (75x42),17900.0,7400.0,0.12,Express,2026,07,09
+U-50358,1,2026,07,07,C-1045,Suresh Patel,"635, Indiranagar",560038,Shopify,DEL,EQ7860,Ergo Queen Mattress (78x60),19700.0,8400.0,0.16,Express,2026,07,08
+U-50359,1,2026,07,07,C-1051,Amit Chatterjee,"927, Andheri East",400069,Shopify,DEL,ED7842,Ergo Double Mattress (78x42),13800.0,5900.0,-0.1,Express,2026,07,10
+U-50359,2,2026,07,07,C-1051,Amit Chatterjee,"927, Andheri East",400069,Shopify,DEL,EQ7260,Ergo Queen Mattress (72x60),18100.0,7800.0,0.12,Express,2026,07,10
+U-50359,3,2026,07,07,C-1051,Amit Chatterjee,"927, Andheri East",400069,Shopify,DEL,EK7872,Ergo King Mattress (78x72),23600.0,10100.0,0.06,Express,2026,07,08
+U-50359,4,2026,07,07,C-1051,Amit Chatterjee,"927, Andheri East",400069,Shopify,DEL,LK7872,Latex King Mattress (78x72),43600.0,18200.0,0.13,Express,2026,07,10
+U-50360,1,2026,07,07,C-1040,Arjun Nair,"408, Connaught Place",110001,Flipkart,DEL,LQ7560,Latex Queen Mattress (75x60),35000.0,14600.0,0.16,Express,2026,07,09
+U-50360,2,2026,07,07,C-1040,Arjun Nair,"408, Connaught Place",110001,Flipkart,DEL,LD7542,Latex Double Mattress (75x42),24500.0,10200.0,0.16,Express,2026,07,10
+U-50361,1,2026,07,07,C-1052,Amit Deshmukh,"238, Lajpat Nagar",110024,Flipkart,DEL,LQ7260,Latex Queen Mattress (72x60),33600.0,14000.0,0.05,Express,2026,07,10
+U-50362,1,2026,07,07,C-1012,Shweta Patel,"652, Connaught Place",110001,Amazon,DEL,OS7530,Ortho Small Mattress (75x30),12800.0,5300.0,0.18,Express,2026,07,08
+U-50362,2,2026,07,07,C-1012,Shweta Patel,"652, Connaught Place",110001,Amazon,DEL,EQ7260,Ergo Queen Mattress (72x60),18100.0,7800.0,0.13,Express,2026,07,10
+U-50363,1,2026,07,07,C-1048,Karan Verma,"983, Andheri East",400069,Amazon,DEL,ES7830,Ergo Small Mattress (78x30),9800.0,4200.0,0.07,Express,2026,07,09
+U-50363,2,2026,07,07,C-1048,Karan Verma,"983, Andheri East",400069,Amazon,DEL,EQ7560,Ergo Queen Mattress (75x60),18900.0,8100.0,0.19,Express,2026,07,10
+U-50364,1,2026,07,07,C-1037,Arjun Patel,"508, Indiranagar",560038,Amazon,DEL,EK7572,Ergo King Mattress (75x72),22700.0,9700.0,0.07,Express,2026,07,10
+U-50364,2,2026,07,07,C-1037,Arjun Patel,"508, Indiranagar",560038,Amazon,DEL,LQ7560,,35000.0,14600.0,0.07,Express,2026,07,10
+U-50364,3,2026,07,07,C-1037,Arjun Patel,"508, Indiranagar",560038,Amazon,DEL,LD7842,Latex Double Mattress (78x42),25500.0,10600.0,0.08,Express,2026,07,08
+U-50365,1,2026,07,07,C-1043,Arjun Verma,"617, Whitefield",560066,Flipkart,DEL,EQ7860,Ergo Queen Mattress (78x60),19700.0,8400.0,0.08,Express,2026,07,08
+U-50365,2,2026,07,07,C-1043,Arjun Verma,"617, Whitefield",560066,Flipkart,DEL,LK7572,Latex King Mattress (75x72),42000.0,17500.0,0.14,Express,2026,07,10
+U-50366,1,2026,07,07,C-1008,Ananya Reddy,"651, Bandra West",400050,Shopify,DEL,EK7872,Ergo King Mattress (78x72),23600.0,10100.0,0.14,Express,2026,07,09
+U-50367,1,2026,07,07,C-1010,Rajesh Bhasin,"921, Koramangala",560095,Shopify,DEL,OK7872,Ortho King Mattress (78x72),31800.0,13100.0,0.07,Express,2026,07,08
+U-50368,1,2026,07,07,C-1014,Pooja Reddy,"996, Whitefield",560066,Amazon,DEL,EQ7260,Ergo Queen Mattress (72x60),18100.0,7800.0,0.19,Express,2026,07,10
+U-50368,2,2026,07,07,C-1014,Pooja Reddy,"996, Whitefield",560066,Amazon,DEL,OD7842,Ortho Double Mattress (78x42),18600.0,7700.0,-0.1,Express,2026,07,09
+U-50368,3,2026,07,07,C-1014,Pooja Reddy,"996, Whitefield",560066,Amazon,DEL,LK7872,,43600.0,18200.0,-0.1,Express,2026,07,10
+U-50368,4,2026,07,07,C-1014,Pooja Reddy,"996, Whitefield",560066,Amazon,DEL,OD7842,Ortho Double Mattress (78x42),18600.0,7700.0,-0.1,Express,2026,07,08

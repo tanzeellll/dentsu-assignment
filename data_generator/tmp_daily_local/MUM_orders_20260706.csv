@@ -1,0 +1,28 @@
+order_id,order_item_id,order_year,order_month,order_day,customer_id,customer_name,shipping_address,shipping_pincode,channel,warehouse,sku,product_name,gross_sales,product_cost,discount_percentage,shipment_mode,shipment_year,shipment_month,shipment_day
+U-50273,1,2026,07,06,C-1039,Shweta Mehta,"239, Indiranagar",560038,Amazon,MUM,OD7242,Ortho Double Mattress (72x42),17100.0,7100.0,0.1,Express,2026,07,07
+U-50273,2,2026,07,06,C-1039,Shweta Mehta,"239, Indiranagar",560038,Amazon,MUM,EQ7860,Ergo Queen Mattress (78x60),19700.0,8400.0,0.19,Express,2026,07,07
+U-50274,1,2026,07,06,C-1018,Ritu Sharma,"722, Bandra West",400050,Amazon,MUM,OD7842,Ortho Double Mattress (78x42),18600.0,7700.0,0.08,Express,2026,07,07
+U-50274,2,2026,07,06,C-1018,Ritu Sharma,"722, Bandra West",400050,Amazon,MUM,ES7530,Ergo Small Mattress (75x30),9400.0,4000.0,0.18,Express,2026,07,07
+U-50274,3,2026,07,06,C-1018,Ritu Sharma,"722, Bandra West",400050,Amazon,MUM,LS7830,Latex Small Mattress (78x30),18200.0,7600.0,-0.1,Express,2026,07,09
+U-50274,4,2026,07,06,C-1018,Ritu Sharma,"722, Bandra West",400050,Amazon,MUM,P-XFIRM,Extra Firm Ortho Pillow,1200.0,380.0,0.18,Express,2026,07,08
+U-50275,1,2026,07,06,C-1001,Vikas Kulkarni,"234, Koramangala",560095,Shopify,MUM,P-MEM,Memory Foam Pillow,1500.0,450.0,0.13,Express,2026,07,07
+U-50275,2,2026,07,06,C-1001,Vikas Kulkarni,"234, Koramangala",560095,Shopify,MUM,ED7542,Ergo Double Mattress (75x42),13200.0,5700.0,0.07,Express,2026,07,07
+U-50275,3,2026,07,06,C-1001,Vikas Kulkarni,"234, Koramangala",560095,Shopify,MUM,LS7230,Latex Small Mattress (72x30),16800.0,7000.0,0.15,Express,2026,07,08
+U-50276,1,2026,07,06,C-1043,Arjun Verma,"617, Whitefield",560066,Flipkart,MUM,LD7242,Latex Double Mattress (72x42),23500.0,9800.0,0.09,Express,2026,07,08
+U-50277,1,2026,07,06,C-1038,Shweta Iyer,"411, Bandra West",400050,Flipkart,MUM,LK7872,Latex King Mattress (78x72),43600.0,18200.0,0.19,Express,2026,07,09
+U-50277,1,2026,07,06,C-1038,Shweta Iyer,"411, Bandra West",400050,Flipkart,MUM,LK7872,Latex King Mattress (78x72),43600.0,18200.0,0.19,Express,2026,07,09
+U-50277,2,2026,07,06,C-1038,Shweta Iyer,"411, Bandra West",400050,Flipkart,MUM,EQ7260,Ergo Queen Mattress (72x60),18100.0,7800.0,0.07,Express,2026,07,08
+U-50277,3,2026,07,06,C-1038,Shweta Iyer,"411, Bandra West",400050,Flipkart,MUM,OS7530,Ortho Small Mattress (75x30),12800.0,5300.0,0.11,Express,2026,07,07
+U-50278,1,2026,07,06,C-1053,Rajesh Chatterjee,"642, Koramangala",560095,Flipkart,MUM,OD7842,Ortho Double Mattress (78x42),18600.0,7700.0,0.13,Express,2026,07,09
+U-50278,2,2026,07,06,C-1053,Rajesh Chatterjee,"642, Koramangala",560095,Flipkart,MUM,ED7242,Ergo Double Mattress (72x42),12700.0,5400.0,,Express,2026,07,08
+U-50279,1,2026,07,06,C-1019,Sneha Singh,"308, Koramangala",560095,Shopify,MUM,ES7230,Ergo Small Mattress (72x30),9100.0,3900.0,0.09,Express,2026,07,09
+U-50279,2,2026,07,06,C-1019,Sneha Singh,"308, Koramangala",560095,Shopify,MUM,LQ7260,Latex Queen Mattress (72x60),33600.0,14000.0,0.17,Express,2026,07,09
+U-50280,1,2026,07,06,C-1054,Ritu Rao,"567, Connaught Place",110001,Amazon,MUM,P-MEM,Memory Foam Pillow,1500.0,450.0,0.09,Express,2026,07,09
+U-50281,1,2026,07,06,C-1050,Vikas Bhasin,"585, Lajpat Nagar",110024,Flipkart,MUM,LD7542,Latex Double Mattress (75x42),24500.0,10200.0,0.07,Express,2026,07,07
+U-50281,2,2026,07,06,C-1050,Vikas Bhasin,"585, Lajpat Nagar",110024,Flipkart,MUM,ES7530,Ergo Small Mattress (75x30),9400.0,4000.0,0.13,Express,2026,07,09
+U-50282,1,2026,07,06,C-1029,Divya Deshmukh,"241, Koramangala",560095,Flipkart,MUM,OD7842,Ortho Double Mattress (78x42),18600.0,7700.0,0.13,Express,2026,07,07
+U-50282,2,2026,07,06,C-1029,Divya Deshmukh,"241, Koramangala",560095,Flipkart,MUM,LQ7560,Latex Queen Mattress (75x60),35000.0,14600.0,0.08,Express,2026,07,09
+,1,2026,07,06,C-1036,Arjun Joshi,"318, Whitefield",560066,Flipkart,MUM,OK7272,Ortho King Mattress (72x72),29400.0,12100.0,0.17,Express,2026,07,08
+U-50284,1,2026,07,06,C-1047,Divya Reddy,"646, Dwarka",110075,Flipkart,MUM,OS7530,Ortho Small Mattress (75x30),12800.0,5300.0,0.07,Express,2026,07,08
+U-50285,1,2026,07,06,C-1036,Arjun Joshi,"318, Whitefield",560066,Amazon,MUM,OK7872,Ortho King Mattress (78x72),31800.0,13100.0,0.17,Express,2026,07,07
+U-50286,1,2026,07,06,C-1052,Amit Deshmukh,"238, Lajpat Nagar",110024,Shopify,MUM,P-XSOFT,Extra Soft Microfiber Pillow,1000.0,300.0,0.16,Express,2026,07,09

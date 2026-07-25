@@ -1,0 +1,17 @@
+year_month,warehouse,sku,product_name,inventory_quantity,cost_per_unit
+2026-07,DEL,LK7872,Latex King Mattress (78x72),56,18200.0
+2026-07,DEL,EQ7260,Ergo Queen Mattress (72x60),39,7800.0
+2026-07,DEL,ED7842,Ergo Double Mattress (78x42),0,5900.0
+2026-07,DEL,OQ7860,Ortho Queen Mattress (78x60),102,11000.0
+2026-07,DEL,LK7572,Latex King Mattress (75x72),107,17500.0
+2026-07,DEL,P-XFIRM,Extra Firm Ortho Pillow,917,380.0
+2026-07,DEL,OK7272,Ortho King Mattress (72x72),125,12100.0
+2026-07,DEL,ED7242,Ergo Double Mattress (72x42),132,5400.0
+2026-07,DEL,P-MEM,Memory Foam Pillow,50,450.0
+2026-07,DEL,LK7272,Latex King Mattress (72x72),50,16800.0
+2026-07,DEL,ES7530,Ergo Small Mattress (75x30),166,4000.0
+2026-07,DEL,P-XSOFT,Extra Soft Microfiber Pillow,64,300.0
+2026-07,DEL,LQ7260,Latex Queen Mattress (72x60),105,14000.0
+2026-07,DEL,EK7272,Ergo King Mattress (72x72),19,9300.0
+2026-07,DEL,ES7230,Ergo Small Mattress (72x30),106,3900.0
+2026-07,DEL,OS7530,Ortho Small Mattress (75x30),760,5300.0
